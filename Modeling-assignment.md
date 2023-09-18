@@ -11,6 +11,7 @@ Ruth
 Zeke
 
 #General Idea:
-![General Idea]("C:\Users\Ezeki\Downloads\generalIDEA.png")
+
+![generalIDEA](https://github.com/spencerg11/IntroSE/assets/73547936/5d6b1f1d-b777-4745-9c4e-9dde48c67ed8)
 
 
