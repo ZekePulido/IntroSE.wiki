@@ -12,4 +12,4 @@ Zeke
 
 #General idea:
 
-![]("C:\Users\Ezeki\Downloads\generalIDEA.png")
+![alt text]("C:\Users\Ezeki\Downloads\generalIDEA.png")
