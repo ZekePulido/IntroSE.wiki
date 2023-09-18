@@ -11,5 +11,4 @@ Ruth
 Zeke
 
 #General idea:
-
 ![]("C:\Users\Ezeki\Downloads\generalIDEA.png")
