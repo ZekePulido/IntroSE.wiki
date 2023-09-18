@@ -11,5 +11,4 @@ Ruth
 Zeke
 
 #General idea:
-
-![alt text]("C:\Users\Ezeki\Downloads\generalIDEA.png")
+![General Idea]("C:\Users\Ezeki\Downloads\generalIDEA.png")
