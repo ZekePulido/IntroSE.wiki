@@ -10,6 +10,8 @@ Ruth
 #Behavior-modeling:
 Zeke
 
+#General Idea:
+
 ![generalIDEA]("C:\Users\Ezeki\Downloads\generalIDEA.png")
 
 
