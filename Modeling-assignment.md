@@ -3,7 +3,8 @@ Drew
 
 #Scenerio-based modeling:
 Spencer
-C:\Users\Spencer\Downloads\Scenario-Based Diagram.png
+![Scenario-Based Diagram](https://github.com/spencerg11/IntroSE/assets/117400405/e76f953c-3b6f-487b-a924-33d5d33880ff)
+
 
 #Functional based modeling:
 Ruth
