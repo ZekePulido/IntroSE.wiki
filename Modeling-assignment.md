@@ -10,8 +10,8 @@ Ruth
 #Behavior-modeling:
 Zeke
 
-#General Idea:
+Fine-state diagram:
 
-![generalIDEA](https://github.com/spencerg11/IntroSE/assets/73547936/5d6b1f1d-b777-4745-9c4e-9dde48c67ed8)
+![Blank diagram - Page 4](https://github.com/spencerg11/IntroSE/assets/73547936/4bd5559d-f78f-498a-a9d9-82db2fe15f80)
 
 
