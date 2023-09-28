@@ -1,5 +1,6 @@
 #Class-based modeling:
 Drew
+![drew](https://github.com/spencerg11/IntroSE/assets/73547936/470a06a9-e1ff-401f-ac95-314851e45b5f)
 
 #Scenerio-based modeling:
 Spencer
