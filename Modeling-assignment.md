@@ -27,4 +27,8 @@ Zeke
 
 ![Blank diagram - Page 4 (1)](https://github.com/spencerg11/IntroSE/assets/73547936/57c2fe7a-8a3e-4f5a-9513-ee6923c3ce9d)
 
+## Architecture Diagram:
+![Blank diagram - component diagram](https://github.com/spencerg11/IntroSE/assets/73547936/93d3f2cc-fb9b-4607-9ddb-a1cfa300e5fc)
+
+
 
