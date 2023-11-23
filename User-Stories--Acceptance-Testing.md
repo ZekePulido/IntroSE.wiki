@@ -59,3 +59,79 @@ The user should be able to click the log-in button to log in to their account.
    - When I attempt to log in without entering any credentials,
    - Then I should see error messages indicating that both username and password are required,
    - And I should remain on the login page.
+
+# As a user, I should be able to access my friend's timelines
+
+** Details **
+I should be able to see my friend's posts on my dashboard.
+
+** Acceptance Criteria **
+
+1. ** Friend's Posts on Dashboard: **
+   - Given that I am logged into my account,
+   - And I have friends on the platform,
+   - When I access my dashboard,
+   - And I should see posts from my friends prominently displayed.
+
+2. ** Unfriending: **
+   - Given that I am friends with another user,
+   - When I unfriend that user,
+   - Then their posts should no longer appear on my dashboard,
+   - And I should no longer see updates from that user on my dashboard.
+
+3. ** Post Interactivity: **
+   - Given that I see a post from a friend on my dashboard,
+   - When I interact with a post (like, dislike, comment, favorite, share),
+   - Then it will be on that specific post,
+   - And the interaction should be reflected on both my and my friend's 
+     timelines.
+
+# As a user, I should be able to compose, edit, and delete status posts on my timeline.
+
+** Details: ** 
+User should be able to create posts for their statuses. This includes being able to create, edit, and delete these status posts located on their timeline.
+
+** Acceptance Criteria: **
+
+1. ** Compose a Status Post: **
+   - Given that I am logged into my account,
+   - When I navigate to my timeline or status update section,
+   - Then I should see a "Create Post" button.
+   - And when I click on the button,
+   - Then I should be presented with a text area or input field to compose a new 
+     status post.
+
+2. ** Post Content **
+   - Given that I am composing a new status post,
+   - When I enter text, images, or multimedia content,
+   - Then the system should support a reasonable limit for the length of the 
+     text,
+   - And the multimedia content should be uploaded and displayed appropriately.
+
+3. ** Edit Status Post: **
+  - Given that I have previously posted a status,
+  - When I view the post on my timeline,
+  - Then I should see an "Edit" option or icon.
+  - And when I click on the "Edit" option,
+  - Then I should be able to modify the content of the status post.
+  - And after editing, the updated content should be reflected on my timeline.
+
+4. ** Delete Status Post: **
+   - Given that I have previously posted a status,
+   - When I view the post on my timeline,
+   - Then I should see a "Delete" option or icon.
+   - And when I click on the "Delete" option,
+   - Then I should be prompted to confirm the deletion.
+   - And upon confirmation, the post should be permanently removed from my 
+     timeline.
+
+5. ** Timestamps: **
+  - Given that I am viewing my timeline,
+  - When I see a status post,
+  - Then I should see a timestamp indicating when the post was published.
+
+6. ** Confirmation for Deletion: **
+   - Given that I am deleting a status post,
+   - When I click on the "Delete" option,
+   - Then I should receive a confirmation prompt to prevent accidental 
+     deletions.
