@@ -173,3 +173,89 @@ The user should be able to control being friends with this friend. There needs t
    - Then I should see an option to unfriend them.
    - And upon confirmation, the friend should be removed from my friend list.
 
+#As a user, I should be able to comment on my friend's post
+
+**Details:**
+The user should be able to like comments on their friend's post
+
+**Acceptance Criteria:**
+
+1. **View Friend's Post:**
+   - Given that I am logged into my account,
+   - When I navigate to my dashboard or friend's profile,
+   - Then I should see a post from my friend.
+
+2. **Comment on Friend's Post:**
+   - Given that I am viewing my friend's post,
+   - When I click on the comment section or a "Comment" button,
+   - Then I should see a text area or input field to compose a comment.
+   - And I should be able to enter my comment.
+
+3. **Post Comment:**
+   - Given that I have composed a comment,
+   - When I click on the "Post" or "Submit" button,
+   - Then my comment should be immediately visible on my friend's post.
+
+4. **Comment Visibility:**
+   - Given that I have posted a comment,
+   - When I refresh the page or revisit the post,
+   - Then my comment should remain visible.
+   - And the comment should be visible to others based on the post's privacy 
+     settings.
+
+5. **Delete Comment**
+   - Given that I have posted a comment,
+   - When I view the comment,
+   - Then I should see an option to delete the comment.
+   - And when I click on the "Delete" option,
+   - Then I should be prompted to confirm the deletion.
+   - And upon confirmation, the comment should be immediately removed.
+
+#As a user, I should be able to share my friend's posts
+
+**Details:**
+The user should be able to share their friend's posts and submit them in their posts. It would be something like retweeting on Twitter or facebook's share system
+
+**Acceptance Criteria:**
+
+1.**View Friend's Post:**
+  - Given that I am logged into my account,
+  - When I navigate to my dashboard or friend's profile,
+  - Then I should see a post from my friend.
+
+2.**Share Friend's Post:**
+  - Given that I am viewing my friend's post,
+  - When I click on the "Share" option or a "Share" button,
+  - Then I should see options to share the post on my timeline or in other 
+    specified locations.
+
+3.**Mention Friends in Shared Posts:**
+  - Given that I am customizing a shared post,
+  - When I mention a friend's username preceded by a symbol (e.g., @),
+  - Then my friend can be visited through that link of the shared post.
+
+#As a user, I want to see a home page for the social media platform|
+
+**Details:**
+Every social media platform has a home page. The home page should have everything the other platforms have.
+
+**Acceptance Criteria:**
+
+1.**Login to Access Dashboard:**
+   - Given that I am on the HomePage,
+   - When I enter my credentials and log in,
+   - Then I should be redirected to the dashboard upon successful 
+     authentication.
+
+2. **Create an account**
+   - Given that I am on the HomePage,
+   - When I enter my credentials to create an account,
+   - Then I should be redirected to the dashboard upon successful 
+     authentication.
+
+#As a user, I want to be able to view a login page
+
+**Details:**
+All social media platforms have login pages that prompt the user to either log in or create an account. This is crucial to have for our app to flow properly.
+
+
