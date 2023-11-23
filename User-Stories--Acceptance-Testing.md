@@ -109,12 +109,12 @@ User should be able to create posts for their statuses. This includes being able
    - And the multimedia content should be uploaded and displayed appropriately.
 
 3. **Edit Status Post:**
-  - Given that I have previously posted a status,
-  - When I view the post on my timeline,
-  - Then I should see an "Edit" option or icon.
-  - And when I click on the "Edit" option,
-  - Then I should be able to modify the content of the status post.
-  - And after editing, the updated content should be reflected on my timeline.
+   - Given that I have previously posted a status,
+   - When I view the post on my timeline,
+   - Then I should see an "Edit" option or icon.
+   - And when I click on the "Edit" option,
+   - Then I should be able to modify the content of the status post.
+   - And after editing, the updated content should be reflected on my timeline.
 
 4. **Delete Status Post:**
    - Given that I have previously posted a status,
@@ -126,9 +126,9 @@ User should be able to create posts for their statuses. This includes being able
      timeline.
 
 5. **Timestamps:**
-  - Given that I am viewing my timeline,
-  - When I see a status post,
-  - Then I should see a timestamp indicating when the post was published.
+   - Given that I am viewing my timeline,
+   - When I see a status post,
+   - Then I should see a timestamp indicating when the post was published.
 
 6. **Confirmation for Deletion:**
    - Given that I am deleting a status post,
