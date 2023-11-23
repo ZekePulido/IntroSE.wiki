@@ -135,3 +135,41 @@ User should be able to create posts for their statuses. This includes being able
    - When I click on the "Delete" option,
    - Then I should receive a confirmation prompt to prevent accidental 
      deletions.
+
+# As a user, I should be able to interact with my friends. 
+
+**Details:**
+The user should be able to control being friends with this friend. There needs to be a way for the user to remove friends and send friend requests.
+
+**Acceptance Criteria:**
+
+1. **Friend List:**
+   - Given that I am logged into my account,
+   - When I navigate to my profile or dashboard,
+   - Then I should see a list of my friends.
+   - And the list should display their profile pictures and usernames.
+
+2. ** Send Friend Requests:**
+   - Given that I am on the platform,
+   - When I visit another user's profile,
+   - Then I should see an option to send a friend request.
+   - And the other user should see the friend request.
+
+3. ** Withdraw Friend Requests:**
+   - Given that I am logged into my account,
+   - When I navigate to my profile or dashboard,
+   - Then I should see an option to withdraw a friend request.
+   - And the other user should not see the friend request.
+
+4. **Accept/Reject Friend Requests:**
+   - Given that I received a friend request,
+   - When I navigate to my notifications or friend requests section,
+   - Then I should see pending friend requests.
+   - And I should have the option to accept or reject each request.
+
+5. **Unfriend Users:**
+   - Given that I am viewing my friend list,
+   - When I click on a friend's profile,
+   - Then I should see an option to unfriend them.
+   - And upon confirmation, the friend should be removed from my friend list.
+
