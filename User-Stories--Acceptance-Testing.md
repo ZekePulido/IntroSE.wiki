@@ -264,5 +264,161 @@ All social media platforms have login pages that prompt the user to either log i
    - Given I click login on the HomePage,
    - Then I am redirected to the Login screen.
 
+# As a user, I want to be able to view my profile page.
 
+**Details:**
+The user should be able to view their profile page. Their profile page should display all of the information that was put in when registered such as their first and last name, and birthday.
 
+**Acceptance Criteria:**
+
+1. **Viewable Profile Page**
+   - Given I am logged in,
+   - Then I am able to view all of my information that is viewed to other users.
+
+# As a user, I want to view my timeline/status on my dashboard
+
+**Details**
+Having the ability to view timelines/posts is crucial for the platform. This will be the most important part of the app. This is where the posts and statuses will be displayed.
+
+**Acceptance Criteria:**
+
+1. **Viewable timeline**
+   - Given I am logged in,
+   - Then I am able to see all of my friend's posts on my timeline
+
+# As a user, I want to be able to view the create account page
+
+**Details:**
+There needs to be a page where the user can navigate if they do not already have an account created. It needs to have everything that is needed for other modern social media apps.
+
+** Acceptance Criteria:**
+
+1. **Viewable timeline**
+   - Given I am logged in,
+   - Then I can view the Create Account Page.
+
+# As a user, I should be able to log in and be authenticated if I enter the correct credentials
+
+**see User log in story....**
+
+# As a user, I want to be able to upload an image for my profile picture
+
+**Details:**
+There needs to be some personalization for each account. Allowing profile pictures will solve this problem. It will have further features as well.
+
+**Acceptance Criteria:**
+
+1. **Access Profile Settings:**
+   - Given that I am logged into my account,
+   - When I navigate to my profile or account settings,
+   - Then there should be an option to manage my profile picture.
+
+2. **Upload Profile Picture:**
+   - Given that I am in the profile picture management section,
+   - When I click on the "Upload" or "Change" button,
+   - Then I should be able to select an image file from my device.
+
+3. **Save Profile Picture:**
+   - Given that I am satisfied with the selected or edited image,
+   - When I click on the "Save" or "Update" button,
+   - Then the profile picture should be updated and immediately visible on my 
+     profile.
+
+4. **Default Profile Picture**
+   - Given that I haven't uploaded a custom profile picture,
+   - When I view my profile,
+   - Then I should see a default or placeholder profile picture.
+
+# As a User, I want to be able to edit my information on the profile page
+
+**Details:**
+The user needs to be able to edit their information on the profile page. This will make it so they can change their name, email, and password
+
+**Acceptance Criteria:**
+
+1. **Access Profile Editing:**
+   - Given that I am logged into my account,
+   - When I navigate to my profile or account settings,
+   - Then there should be an option to edit my profile information.
+
+2. **Edit Personal Information:**
+   - Given that I am in the profile editing section,
+   - When I click on the "Edit" or "Update" button next to personal information 
+     (e.g., name, bio),
+   - Then I should be able to modify the information in the corresponding 
+     fields.
+
+3. **Default Information:**
+   - Given that I haven't entered certain information,
+   - When others view my profile,
+   - Then they should see default or placeholder text for missing information.
+
+4. **Change Profile Picture from Editing Section:**
+   - Given that I am editing my profile information,
+   - When I want to change my profile picture,
+   - Then there should be an option or link to access the profile picture 
+     upload/editing functionality.
+
+# As a user, I should be able to like my friend's post
+
+**Details:**
+The user should be able to like their friend's posts
+
+**Acceptance Criteria:**
+
+1. **View Friend's Post:**
+   - Given that I am logged into my account,
+   - When I navigate to my dashboard or friend's profile,
+   - Then I should see a post from my friend.
+
+2. **Like Friend's Post:**
+   - Given that I am viewing my friend's post,
+   - When I click on the "Like" button or a similar reaction option,
+   - Then my like should be immediately reflected on the post.
+
+3. **Like Count:**
+   - Given that I have liked my friend's post,
+   - When I view the post,
+   - Then I should see an updated like count indicating the total number of 
+     likes on the post.
+
+4. **Unlike Post:**
+   - Given that I have liked my friend's post,
+   - When I click on the "Unlike" button or a similar option,
+   - Then my like should be removed from the post.
+   - And the like count should be updated accordingly.
+
+# As a user, I want to be able to deny friend requests. 
+
+**View Friend request user story...**
+
+# As a user, I want to be able to dislike posts
+
+**Details:**
+I want to be able to dislike the post to show disapproval.
+
+**Accpetance Criteria:**
+
+1. **View Post:**
+   - Given that I am logged into my account,
+   - When I navigate to my dashboard or a friend's profile,
+   - Then I should see a list of posts.
+
+2. **Dislike Post:**
+   - Given that I am viewing a post,
+   - When I click on the "Dislike" or similar reaction option,
+   - Then my dislike should be immediately reflected on the post.
+
+3. **Dislike Count:**
+   - Given that I have disliked a post,
+   - When I view the post,
+   - Then I should see an updated dislike count indicating the total number of 
+     dislikes on the post.
+
+4. **Remove Dislike:**
+   - Given that I have disliked a post,
+   - When I click on the "Remove Dislike" or a similar option,
+   - Then my dislike should be removed from the post.
+   - the dislike count should be updated accordingly.
+
+# 
