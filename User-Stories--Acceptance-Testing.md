@@ -242,9 +242,9 @@ Every social media platform has a home page. The home page should have everythin
 **Acceptance Criteria:**
 
 1.**Login to Access Dashboard:**
-   - Given that I am on the HomePage,
-   - When I enter my credentials and log in,
-   - Then I should be redirected to the dashboard upon successful 
+  - Given that I am on the HomePage,
+  - When I enter my credentials and log in,
+  - Then I should be redirected to the dashboard upon successful 
      authentication.
 
 2. **Create an account**
