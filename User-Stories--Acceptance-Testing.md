@@ -218,21 +218,21 @@ The user should be able to share their friend's posts and submit them in their p
 
 **Acceptance Criteria:**
 
-1.**View Friend's Post:**
-  - Given that I am logged into my account,
-  - When I navigate to my dashboard or friend's profile,
-  - Then I should see a post from my friend.
+1. **View Friend's Post:**
+   - Given that I am logged into my account,
+   - When I navigate to my dashboard or friend's profile,
+   - Then I should see a post from my friend.
 
-2.**Share Friend's Post:**
-  - Given that I am viewing my friend's post,
-  - When I click on the "Share" option or a "Share" button,
-  - Then I should see options to share the post on my timeline or in other 
+2. **Share Friend's Post:**
+   - Given that I am viewing my friend's post,
+   - When I click on the "Share" option or a "Share" button,
+   - Then I should see options to share the post on my timeline or in other 
     specified locations.
 
-3.**Mention Friends in Shared Posts:**
-  - Given that I am customizing a shared post,
-  - When I mention a friend's username preceded by a symbol (e.g., @),
-  - Then my friend can be visited through that link of the shared post.
+3. **Mention Friends in Shared Posts:**
+   - Given that I am customizing a shared post,
+   - When I mention a friend's username preceded by a symbol (e.g., @),
+   - Then my friend can be visited through that link of the shared post.
 
 # As a user, I want to see a home page for the social media platform|
 
@@ -241,10 +241,10 @@ Every social media platform has a home page. The home page should have everythin
 
 **Acceptance Criteria:**
 
-1.**Login to Access Dashboard:**
-  - Given that I am on the HomePage,
-  - When I enter my credentials and log in,
-  - Then I should be redirected to the dashboard upon successful 
+1. **Login to Access Dashboard:**
+   - Given that I am on the HomePage,
+   - When I enter my credentials and log in,
+   - Then I should be redirected to the dashboard upon successful 
      authentication.
 
 2. **Create an account**
@@ -260,9 +260,9 @@ All social media platforms have login pages that prompt the user to either log i
 
 **Acceptance Criteria:**
 
-1.**Viewable Login screen**
-  - Given I click login on the HomePage,
-  - Then I am redirected to the Login screen.
+1. **Viewable Login screen**
+   - Given I click login on the HomePage,
+   - Then I am redirected to the Login screen.
 
 
 
