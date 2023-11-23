@@ -62,18 +62,18 @@ The user should be able to click the log-in button to log in to their account.
 
 # As a user, I should be able to access my friend's timelines
 
-** Details **
+**Details**
 I should be able to see my friend's posts on my dashboard.
 
-** Acceptance Criteria **
+**Acceptance Criteria**
 
-1. ** Friend's Posts on Dashboard: **
+1. **Friend's Posts on Dashboard:**
    - Given that I am logged into my account,
    - And I have friends on the platform,
    - When I access my dashboard,
    - And I should see posts from my friends prominently displayed.
 
-2. ** Unfriending: **
+2. **Unfriending:**
    - Given that I am friends with another user,
    - When I unfriend that user,
    - Then their posts should no longer appear on my dashboard,
@@ -88,12 +88,12 @@ I should be able to see my friend's posts on my dashboard.
 
 # As a user, I should be able to compose, edit, and delete status posts on my timeline.
 
-** Details: ** 
+**Details:** 
 User should be able to create posts for their statuses. This includes being able to create, edit, and delete these status posts located on their timeline.
 
-** Acceptance Criteria: **
+**Acceptance Criteria:**
 
-1. ** Compose a Status Post: **
+1. **Compose a Status Post:**
    - Given that I am logged into my account,
    - When I navigate to my timeline or status update section,
    - Then I should see a "Create Post" button.
@@ -101,14 +101,14 @@ User should be able to create posts for their statuses. This includes being able
    - Then I should be presented with a text area or input field to compose a new 
      status post.
 
-2. ** Post Content **
+2. **Post Content**
    - Given that I am composing a new status post,
    - When I enter text, images, or multimedia content,
    - Then the system should support a reasonable limit for the length of the 
      text,
    - And the multimedia content should be uploaded and displayed appropriately.
 
-3. ** Edit Status Post: **
+3. **Edit Status Post:**
   - Given that I have previously posted a status,
   - When I view the post on my timeline,
   - Then I should see an "Edit" option or icon.
@@ -116,7 +116,7 @@ User should be able to create posts for their statuses. This includes being able
   - Then I should be able to modify the content of the status post.
   - And after editing, the updated content should be reflected on my timeline.
 
-4. ** Delete Status Post: **
+4. **Delete Status Post:**
    - Given that I have previously posted a status,
    - When I view the post on my timeline,
    - Then I should see a "Delete" option or icon.
@@ -125,12 +125,12 @@ User should be able to create posts for their statuses. This includes being able
    - And upon confirmation, the post should be permanently removed from my 
      timeline.
 
-5. ** Timestamps: **
+5. **Timestamps:**
   - Given that I am viewing my timeline,
   - When I see a status post,
   - Then I should see a timestamp indicating when the post was published.
 
-6. ** Confirmation for Deletion: **
+6. **Confirmation for Deletion:**
    - Given that I am deleting a status post,
    - When I click on the "Delete" option,
    - Then I should receive a confirmation prompt to prevent accidental 
