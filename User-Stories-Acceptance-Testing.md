@@ -421,4 +421,81 @@ I want to be able to dislike the post to show disapproval.
    - Then my dislike should be removed from the post.
    - the dislike count should be updated accordingly.
 
-# 
+# As a User, I want to have a maximum character limit for the posts and limit the type of files upon posting. 
+
+**Details:**
+The user needs to be able to have a max character limit for the posts and limit the type of files upon posting. This makes the system run smoother and does not mess with the styling or break the website.
+
+**Acceptance Criteria:**
+
+1. **Character Counter Display**
+   - Given that I am composing a post,
+   - When I start typing,
+   - Then there should be a visible character counter that dynamically updates 
+     as I type.
+
+2. **Max Character Limit:**
+   - Given that I am composing a post,
+   - When I reach the maximum character limit,
+   - Then I should not be able to type any additional characters.
+   - And the character counter should indicate that the limit has been reached.
+
+# As a user, I want to bookmark different posts and have them stored in my "saved"
+
+**Details:**
+The saved functionality needs to work for the usage of user's saved posts
+
+**Acceptance Criteria:**
+
+1. **Bookmark Button:**
+   - Given that I am logged into my account,
+   - When I view a post,
+   - Then there should be a "Bookmark" or "Save" button associated with the 
+     post.
+
+2. **Remove from Bookmarks:**
+   - Given that I am viewing my bookmarked posts,
+   - When I click on an option to "Remove from Bookmarks" or a similar action,
+   - Then the post should be removed from my saved list.
+   - And I should receive a confirmation that the post has been removed.
+
+3. **View Bookmarked Posts:**
+   - Given that I am logged into my account,
+   - When I navigate to a dedicated "Saved" or "Bookmarks" section,
+   - Then I should see a list of posts that I have bookmarked.
+
+# Test case for Login/Registration
+
+1. **Login:**
+   - Do the Steps for login
+     - Test for Fail/Success
+
+
+2. **Register**
+   - Do the steps of registering
+     - Test for Fail/Success
+
+# Test Case for sending, accepting, rejecting, and withdrawing friend requests.
+
+1. **Sending**
+   - Do the steps for sending requests
+     - Test for Fail/Success 
+
+2. **Accepting**
+   - Do the steps for accepting requests
+     - Tests for Fail/Success
+
+3. **Rejecting**
+   - Do the steps for rejecting requests
+     - Tests for Fail/Success
+
+4. **Withdrawing**
+   - Do the steps for withdrawing requests
+     - Tests for Fail/Success
+
+
+
+
+
+
+
