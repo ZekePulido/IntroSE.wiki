@@ -173,7 +173,7 @@ The user should be able to control being friends with this friend. There needs t
    - Then I should see an option to unfriend them.
    - And upon confirmation, the friend should be removed from my friend list.
 
-#As a user, I should be able to comment on my friend's post
+# As a user, I should be able to comment on my friend's post
 
 **Details:**
 The user should be able to like comments on their friend's post
@@ -211,7 +211,7 @@ The user should be able to like comments on their friend's post
    - Then I should be prompted to confirm the deletion.
    - And upon confirmation, the comment should be immediately removed.
 
-#As a user, I should be able to share my friend's posts
+# As a user, I should be able to share my friend's posts
 
 **Details:**
 The user should be able to share their friend's posts and submit them in their posts. It would be something like retweeting on Twitter or facebook's share system
@@ -234,7 +234,7 @@ The user should be able to share their friend's posts and submit them in their p
   - When I mention a friend's username preceded by a symbol (e.g., @),
   - Then my friend can be visited through that link of the shared post.
 
-#As a user, I want to see a home page for the social media platform|
+# As a user, I want to see a home page for the social media platform|
 
 **Details:**
 Every social media platform has a home page. The home page should have everything the other platforms have.
@@ -253,7 +253,7 @@ Every social media platform has a home page. The home page should have everythin
    - Then I should be redirected to the dashboard upon successful 
      authentication.
 
-#As a user, I want to be able to view a login page
+# As a user, I want to be able to view a login page
 
 **Details:**
 All social media platforms have login pages that prompt the user to either log in or create an account. This is crucial to have for our app to flow properly.
