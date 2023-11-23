@@ -1,4 +1,4 @@
-#1. As a user, I should be able to create an account
+#As a user, I should be able to create an account
 Details:
 The user should be able to click the register button and fill in the credentials.
 
@@ -28,7 +28,7 @@ When I enter the password confirmation,
 Then the system compares the two making sure they match,
 And I will receive feedback if they do not match.
 
-#2. As a user, I should be able to log into my account
+#As a user, I should be able to log into my account
 Details:
 The user should be able to click the log-in button to log in to their account.
 
