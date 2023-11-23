@@ -258,4 +258,11 @@ Every social media platform has a home page. The home page should have everythin
 **Details:**
 All social media platforms have login pages that prompt the user to either log in or create an account. This is crucial to have for our app to flow properly.
 
+**Acceptance Criteria:**
+
+1.**Viewable Login screen**
+  - Given I click login on the HomePage,
+  - Then I am redirected to the Login screen.
+
+
 
