@@ -149,13 +149,13 @@ The user should be able to control being friends with this friend. There needs t
    - Then I should see a list of my friends.
    - And the list should display their profile pictures and usernames.
 
-2. ** Send Friend Requests:**
+2. **Send Friend Requests:**
    - Given that I am on the platform,
    - When I visit another user's profile,
    - Then I should see an option to send a friend request.
    - And the other user should see the friend request.
 
-3. ** Withdraw Friend Requests:**
+3. **Withdraw Friend Requests:**
    - Given that I am logged into my account,
    - When I navigate to my profile or dashboard,
    - Then I should see an option to withdraw a friend request.
