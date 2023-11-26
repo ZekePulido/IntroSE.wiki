@@ -234,7 +234,7 @@ The user should be able to share their friend's posts and submit them in their p
    - When I mention a friend's username preceded by a symbol (e.g., @),
    - Then my friend can be visited through that link of the shared post.
 
-# As a user, I want to see a home page for the social media platform|
+# As a user, I want to see a home page for the social media platform
 
 **Details:**
 Every social media platform has a home page. The home page should have everything the other platforms have.
