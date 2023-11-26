@@ -273,11 +273,11 @@ The user should be able to view their profile page. Their profile page should di
 
 1. **Viewable Profile Page**
    - Given I am logged in,
-   - Then I am able to view all of my information that is viewed to other users.
+   - Then I am able to view all of the information that other users view.
 
 # As a user, I want to view my timeline/status on my dashboard
 
-**Details**
+**Details:**
 Having the ability to view timelines/posts is crucial for the platform. This will be the most important part of the app. This is where the posts and statuses will be displayed.
 
 **Acceptance Criteria:**
@@ -286,7 +286,7 @@ Having the ability to view timelines/posts is crucial for the platform. This wil
    - Given I am logged in,
    - Then I am able to see all of my friend's posts on my timeline
 
-# As a user, I want to be able to view the create account page
+# As a user, I want to be able to view the Create Account page
 
 **Details:**
 There needs to be a page where the user can navigate if they do not already have an account created. It needs to have everything that is needed for other modern social media apps.
@@ -299,7 +299,7 @@ There needs to be a page where the user can navigate if they do not already have
 
 # As a user, I should be able to log in and be authenticated if I enter the correct credentials
 
-**see User log in story....**
+**see User log-in story....**
 
 # As a user, I want to be able to upload an image for my profile picture
 
@@ -379,7 +379,7 @@ The user should be able to like their friend's posts
 3. **Like Count:**
    - Given that I have liked my friend's post,
    - When I view the post,
-   - Then I should see an updated like count indicating the total number of 
+   - Then I should see an updated count indicating the total number of 
      likes on the post.
 
 4. **Unlike Post:**
@@ -443,7 +443,7 @@ The user needs to be able to have a max character limit for the posts and limit 
 # As a user, I want to bookmark different posts and have them stored in my "saved"
 
 **Details:**
-The saved functionality needs to work for the usage of user's saved posts
+The saved functionality needs to work for the usage of the user's saved posts
 
 **Acceptance Criteria:**
 
