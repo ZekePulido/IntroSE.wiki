@@ -291,7 +291,7 @@ Having the ability to view timelines/posts is crucial for the platform. This wil
 **Details:**
 There needs to be a page where the user can navigate if they do not already have an account created. It needs to have everything that is needed for other modern social media apps.
 
-** Acceptance Criteria:**
+**Acceptance Criteria:**
 
 1. **Viewable timeline**
    - Given I am logged in,
