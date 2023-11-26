@@ -79,7 +79,7 @@ I should be able to see my friend's posts on my dashboard.
    - Then their posts should no longer appear on my dashboard,
    - And I should no longer see updates from that user on my dashboard.
 
-3. ** Post Interactivity: **
+3. **Post Interactivity:**
    - Given that I see a post from a friend on my dashboard,
    - When I interact with a post (like, dislike, comment, favorite, share),
    - Then it will be on that specific post,
