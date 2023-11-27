@@ -50,5 +50,20 @@
 
 # FriendRequests Test:
 
+1. **Test send a friend request**
+   - Tests for sending friend request function.
+   - Asserts that the status request is 302.
+
+2. **Test accept a friend request**
+   - Tests for accepting friend request function.
+   - Asserts that the status request is 302.
+
+3. **Test reject friend request**
+   - Tests for rejecting friend request function.
+   - Asserts that the status request is 302.
+
+4. **Test withdraw friend request**
+   - Tests for withdrawing friend request function.
+   - Asserts that the status request is 302.
 
 # Post Test:
