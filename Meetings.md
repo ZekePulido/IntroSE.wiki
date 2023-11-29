@@ -60,3 +60,15 @@ length: 30 minutes
 Notes: We worked on the presentation for the next class
 
 length: 20 minutes
+
+## 11/15
+
+Notes: We planned and delegated all of the different tasks such as the test cases and the required documents needed.
+
+length: 30 minutes
+
+## 11/22
+
+Notes: We finished what we had left and discussed ways to improve UI. This will be our last meeting
+
+length: 20 minutes
